@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шеф-Помощник</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- ЭКРАН 1: ввод блюда -->
+    <section id="screen1" class="screen active">
+      <h1>Какое блюдо готовите?</h1>
+      <div class="input-row">
+        <input id="dishInput" type="text" placeholder="Например: Мачанка">
+        <button id="voiceBtn" class="icon-btn" title="Голосовой ввод">🎤</button>
+      </div>
+      <button id="searchBtn" class="btn-primary">Найти продукты</button>
+      <p id="hint" class="hint">Попробуйте: мачанка, драники, борщ</p>
+    </section>
+
+    <!-- ЭКРАН 2: список продуктов -->
+    <section id="screen2" class="screen">
+      <h2 id="dishTitle">Продукты для блюда</h2>
+      <ul id="productsList" class="products"></ul>
+      <button id="nextBtn" class="btn-primary">Далее →</button>
+    </section>
+
+    <!-- ЭКРАН 3: заявка -->
+    <section id="screen3" class="screen">
+      <h2>Заявка менеджеру</h2>
+      <div id="orderList" class="order-list"></div>
+      <div class="total-row">
+        <span>Итого</span>
+        <span id="total">0 BYN</span>
+      </div>
+      <button id="sendBtn" class="btn-primary">Отправить ✈</button>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
